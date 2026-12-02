@@ -58,8 +58,8 @@ learning journey.
 - Lesson: distinguish permission error ("no read permission") vs path error ("No such file") vs syntax error ("invalid option")
 
 ## 7. What I Learned / Questions
-- Surprise: << root is locked by default on Kali>>
-- Question: << how do I distinguish normal services from suspicious ones?>>
+- Surprise: root is locked by default on Kali, so `su` to root fails even with the correct password.
+- Question: how do I distinguish a normal running service from a suspicious one?
 
 ## 8. Sensitive Data Handling Policy
 - Never record plaintext passwords, full password hashes, SSH private keys,
