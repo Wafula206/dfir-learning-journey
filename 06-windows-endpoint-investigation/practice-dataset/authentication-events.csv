@@ -1,0 +1,3 @@
+EventRecordID,EventID,Timestamp_EAT,Computer,SubjectUserName,TargetUserName,LogonType,Status,SubStatus,Interpretation
+4907,4625,2026-12-01 23:21:17,HOST_A,HOST_A$,N/A,2,0xc000006d,0xc0000380,Failed interactive-type logon; target account not recorded
+7716,4625,2026-12-04 21:30:47,HOST_A,LOCAL_USER_01,Guest,3,0xc000006e,0xc0000072,Failed network logon targeting a disabled Guest account
